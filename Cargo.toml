@@ -44,8 +44,10 @@ tracing = "0.1.41"
 [dependencies.axum_session]
 #path = "C:/Sources/AxumSession"
 #git = "https://github.com/AscendingCreations/AxumSessions.git"
+git = "https://github.com/santhosh7403/AxumSession.git"
+branch = "feature/throttle-db-updates"
 #branch = "axum0.6"
-version = "0.18.0"
+#version = "0.18.0"
 
 [package.metadata.docs.rs]
 features = ["advanced"]
